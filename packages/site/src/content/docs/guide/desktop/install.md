@@ -58,9 +58,12 @@ what worked and what did not. Any one of these helps:
 
 Include your macOS version, whether the Mac is Apple Silicon or Intel, a screenshot if something
 looks wrong, and the log at `~/Library/Logs/name.jamezrin.lurkloot/serve.log` if something failed.
-Read the log before you post it, and leave out anything you would rather not share. Never post
-passwords or tokens, or the files in `~/Library/Application Support/name.jamezrin.lurkloot/`, which
-hold your sign-ins.
+
+If a test fails and you quit and reopen the app, the new launch truncates `serve.log`. Before
+restarting, copy the log file so you can include the failure output. If the log has rotated, check
+`serve.log.1` for the previous session's log. Read the log before you post it, and leave out anything
+you would rather not share. Never post passwords or tokens, or the files in `~/Library/Application
+Support/name.jamezrin.lurkloot/`, which hold your sign-ins.
 
 ### Linux
 
